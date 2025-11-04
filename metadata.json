@@ -1,0 +1,5 @@
+{
+  "name": "WhatsApp Link Generator",
+  "description": "A simple tool to generate a clickable WhatsApp chat link from a phone number. Enter a number, click generate, and get a shareable wa.me link instantly.",
+  "requestFramePermissions": []
+}
